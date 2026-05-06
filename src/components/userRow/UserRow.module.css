@@ -1,0 +1,115 @@
+.row {
+  cursor: pointer;
+  transition: background 0.12s;
+  outline: none;
+}
+
+.row:hover {
+  background: #f9fafb;
+}
+
+.row:focus-visible {
+  background: #f0f9ff;
+  box-shadow: inset 3px 0 0 #6366f1;
+}
+
+.cell {
+  padding: 12px 16px;
+  vertical-align: middle;
+  font-size: 13px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #374151;
+}
+
+.userCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatarWrap {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+
+.avatarFallback {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #e0e7ff;
+  color: #4f46e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 12px;
+  z-index: 0;
+}
+
+.name {
+  margin: 0;
+  font-weight: 500;
+  color: #111827;
+  font-size: 13px;
+}
+
+.username {
+  margin: 0;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.email {
+  color: #6366f1;
+  font-size: 12px;
+}
+
+.genderBadge {
+  padding: 3px 8px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.male {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.female {
+  background: #fce7f3;
+  color: #be185d;
+}
+
+.other {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.age {
+  font-weight: 500;
+}
+
+.company {
+  font-weight: 500;
+  color: #111827;
+  display: block;
+}
+
+.companyTitle {
+  margin: 0;
+  font-size: 11px;
+  color: #9ca3af;
+}
